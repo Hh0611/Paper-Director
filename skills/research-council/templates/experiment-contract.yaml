@@ -1,0 +1,60 @@
+version: 1
+project: "<project-name>"
+contract_id: "<id>"
+frozen_at: "<ISO-8601 timestamp>"
+status: "draft | frozen | amended | closed"
+
+hypothesis: "<falsifiable hypothesis>"
+estimand:
+  intervention_or_treatment: ""
+  comparison: ""
+  outcome: ""
+  population: ""
+  time_window: ""
+  identification_assumptions: []
+
+primary_outcome: ""
+secondary_outcomes: []
+sample_and_power:
+  target_n: null
+  power_or_mde: ""
+  stopping_rule: ""
+  time_box: ""
+
+allowed_claim_ceiling_before_run: ""
+prohibited_claims: []
+
+data_and_splits:
+  data_manifest: ""
+  split_manifest: ""
+  leakage_checks: []
+  preprocessing_fit_scope: "train_only"
+
+controls_and_confounders:
+  negative_controls: []
+  confounders_or_dag: []
+  overlap_positivity_check: ""
+
+robustness_plan:
+  seeds: []
+  alternative_specifications: []
+  multiple_testing_correction: ""
+  sensitivity_analyses: []
+
+deviation_log: []
+run_manifest_required:
+  - data_hash
+  - code_commit
+  - config_hash
+  - environment
+  - command
+  - seed
+  - all_runs_including_failures
+  - result_artifacts
+
+negative_results_register: "negative_results.md"
+translation_and_external_validity:
+  intended_use: ""
+  target_population_or_setting: ""
+  external_validation_plan: ""
+  safety_or_cost_checks: []

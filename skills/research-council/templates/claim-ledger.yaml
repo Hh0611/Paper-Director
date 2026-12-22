@@ -1,0 +1,19 @@
+version: 1
+project: "<project-name>"
+updated_at: "<ISO-8601 timestamp>"
+claims:
+  - claim_id: "C1"
+    statement: "<one sentence, at the strength currently supported>"
+    claim_type: "descriptive | predictive | causal | mechanistic | normative"
+    status: "active | weakened | defeated | superseded | blocked"
+    evidence_grade: "E0 | E1 | E2 | E3 | E4"
+    supporting_evidence: []
+    counterevidence: []
+    alternative_explanations: []
+    assumptions: []
+    data_provenance: "<raw/verified/proxy/synthetic + hash or path>"
+    scope_and_boundaries: "<population / period / geography / model / external validity>"
+    claim_ceiling: "<maximum wording or claim level allowed by current evidence>"
+    owner: "<role or agent>"
+    next_check: "<decisive test or missing verification>"
+    last_updated: "<ISO-8601 timestamp>"

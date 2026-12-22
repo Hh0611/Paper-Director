@@ -1,0 +1,149 @@
+{
+  "project_name": "",
+  "deliverable_type": "paper | working_paper | proposal | report | defense | submission_package",
+  "target_venue": "",
+  "language": "",
+  "mode": "full | resume | section | audit | revision | replication | measurement | delivery",
+  "current_phase": "G0",
+  "current_gate": "intake",
+  "phase_status": {
+    "G0": "pending",
+    "G1": "pending",
+    "G2": "pending",
+    "G3": "pending",
+    "G4": "pending",
+    "G5": "pending",
+    "G6": "pending",
+    "G7": "pending",
+    "G8": "pending"
+  },
+  "selected_idea_index": null,
+  "phases": {
+    "idea": {
+      "status": "pending",
+      "output_path": null
+    },
+    "literature": {
+      "status": "pending",
+      "output_path": null
+    },
+    "method": {
+      "status": "pending",
+      "output_path": null
+    },
+    "experiment": {
+      "status": "pending",
+      "output_path": null
+    },
+    "writing": {
+      "status": "pending",
+      "output_path": null
+    },
+    "review": {
+      "status": "pending",
+      "output_path": null
+    },
+    "rebuttal": {
+      "status": "pending",
+      "output_path": null
+    }
+  },
+  "gates": {
+    "G0": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G1": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G2": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G3": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G4": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G5": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G6": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G7": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    },
+    "G8": {
+      "status": "pending",
+      "council_verdict": null,
+      "blockers": []
+    }
+  },
+  "artifacts": {
+    "project_brief": null,
+    "references_bib": null,
+    "claim_ledger": "claims/claim-ledger.yaml",
+    "measurement_audit": null,
+    "experiment_contract": null,
+    "spec_or_design": null,
+    "results_dir": null,
+    "paper_markdown": null,
+    "paper_latex": null,
+    "paper_pdf": null,
+    "council_verdicts": [],
+    "reviews": [],
+    "rebuttal": null,
+    "final_audit": null,
+    "ml_causal_brief": null,
+    "unstructured_measurement_plan": null,
+    "network_abm_plan": null,
+    "replication_checklist": null,
+    "replication_report": null,
+    "eda_report": null,
+    "reference_verification_report": null,
+    "reporting_compliance_report": null,
+    "ablation_plan": null,
+    "publication_chart_qa": null,
+    "zh_review_memo": null,
+    "ieee_response_case": null,
+    "ai_research_suite_report": null
+  },
+  "council": {
+    "mode": "light | standard | full",
+    "last_verdict_path": null,
+    "last_verdict": null,
+    "human_decisions_required": []
+  },
+  "claims": {
+    "ledger_path": "claims/claim-ledger.yaml",
+    "highest_claim_ceiling": null,
+    "blocked_claim_ids": []
+  },
+  "constraints": {
+    "data_available": [],
+    "missing_data": [],
+    "runtime_constraints": [],
+    "ethics_or_legal": [],
+    "deadline": null
+  },
+  "next_actions": [],
+  "blockers": [],
+  "created_at": "",
+  "updated_at": ""
+}

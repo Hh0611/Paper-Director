@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Paper Director in research or teaching, please cite this repository."
+type: software
+title: "Paper Director: An Evidence-First Meta-Agent for High-Quality Academic Paper Production"
+authors:
+  - name: "Paper Director Contributors"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+keywords:
+  - academic writing
+  - research agent
+  - evidence-based research
+  - quality gates
+  - peer review
+  - Codex skills
